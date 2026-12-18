@@ -1,6 +1,26 @@
-﻿.env
+﻿# सीक्रेट कीज़ और पासवर्ड
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python फ़ाइलें
 __pycache__/
-*.pyc
-.streamlit/secrets.toml
-.venv/
+*.py[cod]
+*.class
 venv/
+.venv/
+env/
+
+# Node.js / Frontend फ़ाइलें
+node_modules/
+dist/
+build/
+.next/
+
+# एडिटर और सिस्टम फ़ाइलें
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
